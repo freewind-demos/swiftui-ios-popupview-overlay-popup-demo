@@ -1,0 +1,27 @@
+{
+  "object" : {
+    "artifacts" : [
+
+    ],
+    "dependencies" : [
+      {
+        "basedOn" : null,
+        "packageRef" : {
+          "identity" : "popupview",
+          "kind" : "remoteSourceControl",
+          "location" : "https://github.com/exyte/PopupView.git",
+          "name" : "PopupView"
+        },
+        "state" : {
+          "checkoutState" : {
+            "branch" : "master",
+            "revision" : "6b4ab76049a2ad6828e7edc88281b029f8ea3134"
+          },
+          "name" : "sourceControlCheckout"
+        },
+        "subpath" : "PopupView"
+      }
+    ]
+  },
+  "version" : 6
+}

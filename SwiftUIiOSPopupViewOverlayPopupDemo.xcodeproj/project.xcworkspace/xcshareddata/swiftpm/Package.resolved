@@ -1,0 +1,15 @@
+{
+  "originHash" : "f85ec36b55e6c3bddc4e146f4fc996922ed5c902954d863dc9c50577c5aae4c9",
+  "pins" : [
+    {
+      "identity" : "popupview",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/exyte/PopupView.git",
+      "state" : {
+        "branch" : "master",
+        "revision" : "6b4ab76049a2ad6828e7edc88281b029f8ea3134"
+      }
+    }
+  ],
+  "version" : 3
+}
